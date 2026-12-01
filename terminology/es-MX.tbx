@@ -2145,6 +2145,132 @@ Note that this is distinct from "review analyzer", which is the name of the tool
                     </ntig>
                 </langSet>
             </termEntry>
+            <termEntry id="c844">
+                <descrip type="context"></descrip>
+                <langSet xml:lang="en-US">
+                    <ntig>
+                        <termGrp>
+                            <term>account settings</term>
+                            <termNote type="partOfSpeech">noun</termNote>
+                        </termGrp>
+                    </ntig>
+                    <descripGrp>
+                        <descrip type="definition">Configurable options for a user's account.</descrip>
+                    </descripGrp>
+                </langSet>
+                <langSet xml:lang="es-MX">
+                    <ntig>
+                        <termGrp>
+                            <term>ajustes de la cuenta</term>
+                        </termGrp>
+                    </ntig>
+                </langSet>
+            </termEntry>
+            <termEntry id="c677">
+                <descrip type="context"></descrip>
+                <langSet xml:lang="en-US">
+                    <ntig>
+                        <termGrp>
+                            <term>resource monitor</term>
+                            <termNote type="partOfSpeech">noun</termNote>
+                        </termGrp>
+                    </ntig>
+                    <descripGrp>
+                        <descrip type="definition">Resource Monitor is a Firefox sidebar panel that shows per-tab memory and CPU usage for all open tabs in the current window, with tab suspend and close actions. It is positioned as a user-facing counterpart to about:processes, using the same underlying data source.</descrip>
+                    </descripGrp>
+                </langSet>
+                <langSet xml:lang="es-MX">
+                    <ntig>
+                        <termGrp>
+                            <term>monitor de recursos</term>
+                        </termGrp>
+                    </ntig>
+                </langSet>
+            </termEntry>
+            <termEntry id="c856">
+                <descrip type="context"></descrip>
+                <langSet xml:lang="en-US">
+                    <ntig>
+                        <termGrp>
+                            <term>AI enhancement</term>
+                            <termNote type="partOfSpeech">noun</termNote>
+                        </termGrp>
+                    </ntig>
+                    <descripGrp>
+                        <descrip type="definition">An optional product capability powered or enhanced by AI.</descrip>
+                    </descripGrp>
+                </langSet>
+                <langSet xml:lang="es-MX">
+                    <ntig>
+                        <termGrp>
+                            <term>función mejorada con IA</term>
+                        </termGrp>
+                    </ntig>
+                </langSet>
+            </termEntry>
+            <termEntry id="c883">
+                <descrip type="context"></descrip>
+                <langSet xml:lang="en-US">
+                    <ntig>
+                        <termGrp>
+                            <term>crash</term>
+                            <termNote type="partOfSpeech">verb</termNote>
+                        </termGrp>
+                    </ntig>
+                    <descripGrp>
+                        <descrip type="definition">To stop functioning unexpectedly because of a software error.</descrip>
+                    </descripGrp>
+                </langSet>
+                <langSet xml:lang="es-MX">
+                    <ntig>
+                        <termGrp>
+                            <term>cerrarse inesperadamente</term>
+                        </termGrp>
+                    </ntig>
+                </langSet>
+            </termEntry>
+            <termEntry id="c853">
+                <descrip type="context"></descrip>
+                <langSet xml:lang="en-US">
+                    <ntig>
+                        <termGrp>
+                            <term>app icon</term>
+                            <termNote type="partOfSpeech">noun</termNote>
+                        </termGrp>
+                    </ntig>
+                    <descripGrp>
+                        <descrip type="definition">The icon representing an application.</descrip>
+                    </descripGrp>
+                </langSet>
+                <langSet xml:lang="es-MX">
+                    <ntig>
+                        <termGrp>
+                            <term>ícono de la app</term>
+                        </termGrp>
+                    </ntig>
+                </langSet>
+            </termEntry>
+            <termEntry id="c803">
+                <descrip type="context"></descrip>
+                <langSet xml:lang="en-US">
+                    <ntig>
+                        <termGrp>
+                            <term>crash report</term>
+                            <termNote type="partOfSpeech">noun</termNote>
+                        </termGrp>
+                    </ntig>
+                    <descripGrp>
+                        <descrip type="definition">Diagnostic information submitted after a product crash.</descrip>
+                    </descripGrp>
+                </langSet>
+                <langSet xml:lang="es-MX">
+                    <ntig>
+                        <termGrp>
+                            <term>informe de fallo</term>
+                        </termGrp>
+                    </ntig>
+                </langSet>
+            </termEntry>
             <termEntry id="c577">
                 <descrip type="context">Enhanced Tracking Protection is ON for this site</descrip>
                 <langSet xml:lang="en-US">
@@ -2161,7 +2287,28 @@ Note that this is distinct from "review analyzer", which is the name of the tool
                 <langSet xml:lang="es-MX">
                     <ntig>
                         <termGrp>
-                            <term>Protección de rastreo mejorada</term>
+                            <term>Protección mejorada contra el rastreo</term>
+                        </termGrp>
+                    </ntig>
+                </langSet>
+            </termEntry>
+            <termEntry id="c678">
+                <descrip type="context"></descrip>
+                <langSet xml:lang="en-US">
+                    <ntig>
+                        <termGrp>
+                            <term>Mini Window</term>
+                            <termNote type="partOfSpeech">noun</termNote>
+                        </termGrp>
+                    </ntig>
+                    <descripGrp>
+                        <descrip type="definition">Firefox feature that lets users pop any tab or a fragment of a tab into a small, always-on-top window over their main browser window.</descrip>
+                    </descripGrp>
+                </langSet>
+                <langSet xml:lang="es-MX">
+                    <ntig>
+                        <termGrp>
+                            <term>Miniventana</term>
                         </termGrp>
                     </ntig>
                 </langSet>
