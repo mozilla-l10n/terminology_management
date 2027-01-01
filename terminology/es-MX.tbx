@@ -1423,27 +1423,6 @@
                     </ntig>
                 </langSet>
             </termEntry>
-            <termEntry id="c569">
-                <descrip type="context">Fingerprinters collect settings from your browser and computer to create a profile of you. Using this digital fingerprint, they can track you across different websites.</descrip>
-                <langSet xml:lang="en-US">
-                    <ntig>
-                        <termGrp>
-                            <term>fingerprinter</term>
-                            <termNote type="partOfSpeech">noun</termNote>
-                        </termGrp>
-                    </ntig>
-                    <descripGrp>
-                        <descrip type="definition">A fingerprinter is an entity that gathers information about browser users from configuration and settings information that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.</descrip>
-                    </descripGrp>
-                </langSet>
-                <langSet xml:lang="es-MX">
-                    <ntig>
-                        <termGrp>
-                            <term>creador de huellas digitales</term>
-                        </termGrp>
-                    </ntig>
-                </langSet>
-            </termEntry>
             <termEntry id="c595">
                 <descrip type="context">Bookmark this page</descrip>
                 <langSet xml:lang="en-US">
@@ -1481,7 +1460,7 @@
                 <langSet xml:lang="es-MX">
                     <ntig>
                         <termGrp>
-                            <term>creación de huellas digitales</term>
+                            <term>rastreo de identidad digital</term>
                         </termGrp>
                     </ntig>
                 </langSet>
@@ -2225,27 +2204,6 @@ Note that this is distinct from "review analyzer", which is the name of the tool
                     <ntig>
                         <termGrp>
                             <term>cerrarse inesperadamente</term>
-                        </termGrp>
-                    </ntig>
-                </langSet>
-            </termEntry>
-            <termEntry id="c853">
-                <descrip type="context"></descrip>
-                <langSet xml:lang="en-US">
-                    <ntig>
-                        <termGrp>
-                            <term>app icon</term>
-                            <termNote type="partOfSpeech">noun</termNote>
-                        </termGrp>
-                    </ntig>
-                    <descripGrp>
-                        <descrip type="definition">The icon representing an application.</descrip>
-                    </descripGrp>
-                </langSet>
-                <langSet xml:lang="es-MX">
-                    <ntig>
-                        <termGrp>
-                            <term>ícono de la app</term>
                         </termGrp>
                     </ntig>
                 </langSet>
@@ -4451,6 +4409,48 @@ Note that this is distinct from "review analyzer", which is the name of the tool
                     <ntig>
                         <termGrp>
                             <term>autenticación en dos pasos</term>
+                        </termGrp>
+                    </ntig>
+                </langSet>
+            </termEntry>
+            <termEntry id="c853">
+                <descrip type="context"></descrip>
+                <langSet xml:lang="en-US">
+                    <ntig>
+                        <termGrp>
+                            <term>app icon</term>
+                            <termNote type="partOfSpeech">noun</termNote>
+                        </termGrp>
+                    </ntig>
+                    <descripGrp>
+                        <descrip type="definition">The icon representing an application.</descrip>
+                    </descripGrp>
+                </langSet>
+                <langSet xml:lang="es-MX">
+                    <ntig>
+                        <termGrp>
+                            <term>ícono de la aplicación</term>
+                        </termGrp>
+                    </ntig>
+                </langSet>
+            </termEntry>
+            <termEntry id="c569">
+                <descrip type="context">Fingerprinters collect settings from your browser and computer to create a profile of you. Using this digital fingerprint, they can track you across different websites.</descrip>
+                <langSet xml:lang="en-US">
+                    <ntig>
+                        <termGrp>
+                            <term>fingerprinter</term>
+                            <termNote type="partOfSpeech">noun</termNote>
+                        </termGrp>
+                    </ntig>
+                    <descripGrp>
+                        <descrip type="definition">A fingerprinter is an entity that gathers information about browser users from configuration and settings information that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.</descrip>
+                    </descripGrp>
+                </langSet>
+                <langSet xml:lang="es-MX">
+                    <ntig>
+                        <termGrp>
+                            <term>rastreador de identidad digital</term>
                         </termGrp>
                     </ntig>
                 </langSet>
